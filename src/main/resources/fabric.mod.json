@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "calmthevulkan",
+  "version": "${version}",
+  "name": "CalmTheVulkan",
+  "description": "Calm vulkan down",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/calmthevulkan/icon.jpg",
+  "environment": "client",
+  "mixins": [
+    "calmthevulkan.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "dev.solcraft.calmthevulkan.CalmTheVulkan"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">26.3"
+  }
+}
