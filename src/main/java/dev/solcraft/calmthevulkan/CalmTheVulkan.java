@@ -8,6 +8,7 @@ public class CalmTheVulkan implements ModInitializer {
     public static final Logger LOGGER = LogManager.getLogger();
     @Override
     public void onInitialize() {
-        LOGGER.info("[CalmTheVulkan] Loading CalmTheVulkan...");
+        LOGGER.info("[CalmTheVulkan/SolDev] Loading CalmTheVulkan...");
+        LOGGER.info("[CalmTheVulkan/SolDev] ChatGPT did the mixins btw, I've been making sure these mixins don't break.");
     }
 }

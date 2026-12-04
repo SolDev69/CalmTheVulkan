@@ -100,7 +100,7 @@ public abstract class VulkanBackendMixin {
         }
         createInfo.pNext(chain);
 
-        LOGGER.info("[CalmTheVulkan] renderpass2={}, hostReset={}, timeline={} (newly enabled)\n", addRenderpass2, addHostReset, addTimeline);
+        LOGGER.info("[CalmTheVulkan/ChatGPT] renderpass2={}, hostReset={}, timeline={} (newly enabled)\n", addRenderpass2, addHostReset, addTimeline);
         return VK12.vkCreateDevice(physicalDevice, createInfo, allocator, output);
     }
 }

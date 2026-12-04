@@ -5,6 +5,7 @@
   "name": "CalmTheVulkan",
   "description": "Calm vulkan down",
   "license": "All-Rights-Reserved",
+  "authors": ["SolDev", "ChatGPT"],
   "icon": "assets/calmthevulkan/icon.jpg",
   "environment": "client",
   "mixins": [

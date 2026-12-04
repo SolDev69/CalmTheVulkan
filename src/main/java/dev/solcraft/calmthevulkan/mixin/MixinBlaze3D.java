@@ -17,11 +17,12 @@ public class MixinBlaze3D {
     private static BackendCreationException calmTheVulkan$ignoreCapabilities(
             BackendCreationException original
     ) {
-        CalmTheVulkan.LOGGER.info("[CalmTheVulkan] calming the vulkan (relaxing vulkan requirements)");
+        CalmTheVulkan.LOGGER.info("[CalmTheVulkan/SolDev] calming the vulkan (relaxing vulkan requirements)");
         if (original == null) {
             return null;
         }
 
+        CalmTheVulkan.LOGGER.info("[CalmTheVulkan/SolDev] this should fix an error where the game will crash with vague error warnings.");
         return switch (original.getReason()) {
             case VULKAN_MISSING_EXTENSION,
                  VULKAN_MISSING_FEATURE,
