@@ -9,7 +9,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 
 @Mixin(RenderPassCache.class)
 public abstract class RenderPassCacheMixin {
-    @Redirect(method = "getRenderPass", at = @At(value = "INVOKE",
+    @Redirect(method = "getRenderPass*", at = @At(value = "INVOKE",
         target = "Lorg/lwjgl/vulkan/VK12;vkCreateRenderPass2(Lorg/lwjgl/vulkan/VkDevice;Lorg/lwjgl/vulkan/VkRenderPassCreateInfo2;Lorg/lwjgl/vulkan/VkAllocationCallbacks;Ljava/nio/LongBuffer;)I"))
     private int calmthevulkan$createRenderPass(VkDevice device, VkRenderPassCreateInfo2 info,
                                                  VkAllocationCallbacks allocator, LongBuffer out) {
